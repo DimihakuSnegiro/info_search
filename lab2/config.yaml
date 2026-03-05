@@ -1,0 +1,20 @@
+db:
+  host: localhost 
+  port: 27018
+  database: mydatabase2
+  username: admin2
+  password: secret2
+  collection: documents
+
+logic:
+  sites:
+    - name: "Overclockers"
+      base_url: "https://overclockers.ru/blog?type=articles"
+      articles_num: 15000
+
+    - name: "3DNews"
+      base_url: "https://3dnews.ru/news"
+      articles_num: 15000
+
+  request_delay: 0.5
+  recrawl_interval: 86400
