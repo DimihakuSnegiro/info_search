@@ -31,7 +31,7 @@ std::vector<std::string> Stemmer::utf8_split(const std::string& word) {
         else if ((c & 0xF0) == 0xE0) len = 3;
         else if ((c & 0xF8) == 0xF0) len = 4;
         result.push_back(word.substr(i, len));
-        i += len;
+        i += len - 1;
     }
     return result;
 }
